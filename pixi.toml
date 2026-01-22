@@ -1,0 +1,11 @@
+[workspace]
+channels = ["conda-forge"]
+name = "Raiah"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+ipykernel = ">=7.1.0,<8"
+rdkit = ">=2025.9.4,<2026"
